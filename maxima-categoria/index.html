@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Máxima Categoría Manager</title>
+<meta name="description" content="Dirigí tu equipo de carreras desde el karting hasta la Máxima Categoría.">
+<meta property="og:title" content="Máxima Categoría Manager"><meta property="og:description" content="Dirigí tu equipo de carreras desde el karting hasta la Máxima Categoría.">
+<meta property="og:image" content="https://rofystudios.github.io/assets/img/carreras-garaje.webp">
+<link rel="icon" href="../assets/img/rummiando-icono.webp">
+<link rel="stylesheet" href="../assets/fuentes.css"><link rel="stylesheet" href="../assets/site.css">
+</head><body class="carreras" data-juego="maxima-categoria">
+<header class="top"><a class="marca" href="../index.html">Rofy Studios</a><a href="../rummiando/index.html">Rummiando</a><a href="../maxima-categoria/index.html">Máxima Categoría</a><a href="../robots/index.html">Armazones</a></header>
+<main>
+<section class="hero"><div><h1>Del karting a la Máxima Categoría</h1><p>No manejás: dirigís el equipo. Elegí pilotos, neumáticos y paradas en boxes, y llevá tu escudería hasta la cima.</p><div class="acc"><a class="btn" href="#anotarme">Quiero probarlo</a><a class="btn lin" href="#ideas">Proponer una mejora</a></div></div></section>
+<section class="band alt"><div class="trio"><div><h3>Tu estrategia decide</h3><p>Práctica, clasificación y carrera, con lluvia y auto de seguridad.</p></div><div><h3>Tu equipo, tu gente</h3><p>Contratá pilotos y personal, entrenalos y negociá en el mercado.</p></div><div><h3>Un auto que evoluciona</h3><p>Desarrollá piezas, elegí el reglaje y subí de categoría.</p></div></div></section><section class="band alt" id="anotarme"><div class="dos"><div><h2>Subite a la prueba cerrada</h2><p>Es el próximo juego que queremos abrir. Te escribimos apenas haya lugar.</p>
+<p class="quiet">Para abrir un juego en Google Play hacen falta al menos 12 personas probándolo 14 días seguidos. Anotarte ayuda a que salga antes.</p></div>
+<form id="inscripcion">
+<div><label class="lab" for="correo">Tu correo de Google Play</label><input type="email" id="correo" name="correo" required maxlength="200" autocomplete="email" placeholder="nombre@gmail.com"></div>
+<fieldset><legend>Quiero probar</legend><div class="op"><label><input type="checkbox" name="juego" id="j-rummiando" value="rummiando">Rummiando</label><label><input type="checkbox" name="juego" id="j-maxima-categoria" value="maxima-categoria" checked>Máxima Categoría</label><label><input type="checkbox" name="juego" id="j-robots" value="robots">Armazones</label></div></fieldset>
+<fieldset><legend>Me sumo a</legend><div class="op"><label><input type="checkbox" name="prueba" id="p-demo" value="demo" checked>Demos</label><label><input type="checkbox" name="prueba" id="p-cerrada" value="cerrada" checked>Prueba cerrada</label><label><input type="checkbox" name="prueba" id="p-abierta" value="abierta">Prueba abierta</label></div></fieldset>
+<label class="ok1"><input type="checkbox" name="android" id="android" checked>Tengo un celular Android</label>
+<label class="ok1"><input type="checkbox" id="acepto" required><span>Tengo 16 años o más y acepto que Rofy Studios me escriba sobre las pruebas. Puedo pedir la baja cuando quiera. <a href="../privacidad.html">Cómo cuidamos tus datos</a></span></label>
+<input class="miel" name="sitio" id="sitio" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Anotarme</button><p class="aviso" role="status"></p>
+</form></div></section><section class="band" id="ideas"><div class="dos"><div><h2>¿Qué le cambiarías a Máxima Categoría?</h2><p>Contanos una mejora, algo que te molestó o algo por lo que pagarías. Leemos todas; las publicadas se votan y las más votadas pasan a la demo.</p>
+<form id="idea"><fieldset><legend>Es</legend><div class="op"><label><input type="radio" name="tipo" id="t-mejora" value="mejora" checked>Una mejora</label><label><input type="radio" name="tipo" id="t-molestia" value="molestia">Algo que molesta</label><label><input type="radio" name="tipo" id="t-pagaria" value="pagaria">Algo que pagaría</label></div></fieldset>
+<div><label class="lab" for="texto">Tu idea</label><textarea id="texto" name="texto" required minlength="10" maxlength="400"></textarea><small class="quiet">No pongas datos personales: las ideas publicadas las ve todo el mundo.</small></div>
+<input class="miel" name="sitio" id="sitio2" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Enviar idea</button><p class="aviso" role="status"></p></form></div>
+<div><h3>Ideas en votación</h3><p class="quiet" id="sin-ideas">Todavía no hay ideas publicadas. La primera puede ser tuya.</p><ul class="ideas" id="lista-ideas"></ul></div></div></section>
+</main>
+<footer><span>© 2026 Rofy Studios · Paraguay</span><a href="../privacidad.html">Privacidad de la web</a><a href="mailto:rofystudios@gmail.com">rofystudios@gmail.com</a></footer>
+<script src="../assets/config.js"></script><script src="../assets/site.js"></script>
+</body></html>

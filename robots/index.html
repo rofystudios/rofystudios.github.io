@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Armazones: pelea de robots</title>
+<meta name="description" content="Armá robots pieza por pieza y peleá por turnos.">
+<meta property="og:title" content="Armazones: pelea de robots"><meta property="og:description" content="Armá robots pieza por pieza y peleá por turnos.">
+<meta property="og:image" content="https://rofystudios.github.io/assets/img/robots-equipo.webp">
+<link rel="icon" href="../assets/img/rummiando-icono.webp">
+<link rel="stylesheet" href="../assets/fuentes.css"><link rel="stylesheet" href="../assets/site.css">
+</head><body class="robots" data-juego="robots">
+<header class="top"><a class="marca" href="../index.html">Rofy Studios</a><a href="../rummiando/index.html">Rummiando</a><a href="../maxima-categoria/index.html">Máxima Categoría</a><a href="../robots/index.html">Armazones</a></header>
+<main>
+<section class="hero"><div><h1>Armá tu robot y despertá su núcleo</h1><p>Peleas por turnos con robots inspirados en animales de Paraguay. Cambiá brazos, piernas y cabeza: cada pieza trae su propio ataque.</p><p class="quiet">Armazones es un nombre provisorio.</p><div class="acc"><a class="btn" href="#anotarme">Quiero probarlo</a><a class="btn lin" href="#ideas">Proponer un robot</a></div></div><img src="../assets/img/robots-equipo.webp" width="780" height="515" alt="Tres robots: tatú, jaguar y tucán"></section>
+<section class="band alt"><div class="trio"><div><h3>Cada pieza cuenta</h3><p>Tiene su propia vida. Si se rompe, tu robot pierde ese ataque.</p></div><div><h3>El núcleo crece con vos</h3><p>Gana experiencia en cada choque y se queda aunque cambies todo el robot.</p></div><div><h3>Equipos de 1 a 5</h3><p>Elegí quién pelea, quién ataca y a qué rival apuntar.</p></div></div></section><section class="band"><h2>El taller</h2><img src="../assets/img/robots-taller.webp" width="1200" height="560" alt="Taller donde se mejoran el núcleo y las piezas del robot"></section>
+<section class="band alt" id="anotarme"><div class="dos"><div><h2>Sé de los primeros en pelear</h2><p>Todavía está en desarrollo. Anotate y te avisamos cuando abra la demo.</p>
+<p class="quiet">Para abrir un juego en Google Play hacen falta al menos 12 personas probándolo 14 días seguidos. Anotarte ayuda a que salga antes.</p></div>
+<form id="inscripcion">
+<div><label class="lab" for="correo">Tu correo de Google Play</label><input type="email" id="correo" name="correo" required maxlength="200" autocomplete="email" placeholder="nombre@gmail.com"></div>
+<fieldset><legend>Quiero probar</legend><div class="op"><label><input type="checkbox" name="juego" id="j-rummiando" value="rummiando">Rummiando</label><label><input type="checkbox" name="juego" id="j-maxima-categoria" value="maxima-categoria">Máxima Categoría</label><label><input type="checkbox" name="juego" id="j-robots" value="robots" checked>Armazones</label></div></fieldset>
+<fieldset><legend>Me sumo a</legend><div class="op"><label><input type="checkbox" name="prueba" id="p-demo" value="demo" checked>Demos</label><label><input type="checkbox" name="prueba" id="p-cerrada" value="cerrada" checked>Prueba cerrada</label><label><input type="checkbox" name="prueba" id="p-abierta" value="abierta">Prueba abierta</label></div></fieldset>
+<label class="ok1"><input type="checkbox" name="android" id="android" checked>Tengo un celular Android</label>
+<label class="ok1"><input type="checkbox" id="acepto" required><span>Tengo 16 años o más y acepto que Rofy Studios me escriba sobre las pruebas. Puedo pedir la baja cuando quiera. <a href="../privacidad.html">Cómo cuidamos tus datos</a></span></label>
+<input class="miel" name="sitio" id="sitio" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Anotarme</button><p class="aviso" role="status"></p>
+</form></div></section><section class="band" id="ideas"><div class="dos"><div><h2>¿Qué le cambiarías a Armazones?</h2><p>Contanos una mejora, algo que te molestó o algo por lo que pagarías. Leemos todas; las publicadas se votan y las más votadas pasan a la demo.</p>
+<form id="idea"><fieldset><legend>Es</legend><div class="op"><label><input type="radio" name="tipo" id="t-mejora" value="mejora" checked>Una mejora</label><label><input type="radio" name="tipo" id="t-molestia" value="molestia">Algo que molesta</label><label><input type="radio" name="tipo" id="t-pagaria" value="pagaria">Algo que pagaría</label></div></fieldset>
+<div><label class="lab" for="texto">Tu idea</label><textarea id="texto" name="texto" required minlength="10" maxlength="400"></textarea><small class="quiet">No pongas datos personales: las ideas publicadas las ve todo el mundo.</small></div>
+<input class="miel" name="sitio" id="sitio2" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Enviar idea</button><p class="aviso" role="status"></p></form></div>
+<div><h3>Ideas en votación</h3><p class="quiet" id="sin-ideas">Todavía no hay ideas publicadas. La primera puede ser tuya.</p><ul class="ideas" id="lista-ideas"></ul></div></div></section>
+</main>
+<footer><span>© 2026 Rofy Studios · Paraguay</span><a href="../privacidad.html">Privacidad de la web</a><a href="mailto:rofystudios@gmail.com">rofystudios@gmail.com</a></footer>
+<script src="../assets/config.js"></script><script src="../assets/site.js"></script>
+</body></html>
