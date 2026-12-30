@@ -2,7 +2,7 @@
 
 Web de Rofy Studios: portada, una página por juego, inscripción a pruebas, ideas y votos. HTML, CSS y JavaScript sin compilación.
 
-- `index.html`, `rummiando/`, `maxima-categoria/`, `robots/` (la dirección no usa el nombre comercial porque todavía es provisorio), `privacidad.html`.
+- `index.html`, `rummiando/`, `maxima-categoria/`, `robots/` (Robo Builders Battle), `privacidad.html`.
 - `assets/site.css` y `assets/site.js`: estilo y formularios. `assets/config.js`: conexión con Supabase (clave pública).
 - `supabase/web.sql`: tablas privadas y funciones `web_*`. Hay que ejecutarlo **antes** de publicar. Se puede repetir sin perder datos.
 - No mover `app-ads.txt` ni las páginas legales de `rummiando/`: las usan AdMob y Google Play.
