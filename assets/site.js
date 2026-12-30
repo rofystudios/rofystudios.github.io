@@ -87,4 +87,12 @@
       }
     }).catch(() => { vacio.textContent = 'No se pudieron cargar las ideas. Probá más tarde.'; });
   }
+
+  // Los reels se reproducen solos, sin sonido, mientras se ven en pantalla.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const mirar = new IntersectionObserver((vistos) => {
+      for (const v of vistos) v.isIntersecting ? v.target.play().catch(() => {}) : v.target.pause();
+    }, { threshold: 0.5 });
+    document.querySelectorAll('.reel').forEach((v) => mirar.observe(v));
+  }
 }
